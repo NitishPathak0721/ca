@@ -1,0 +1,60 @@
+/* Basic reset and variables */
+:root{--max-width:1100px;--accent:#0b79d0;--muted:#666}
+*{box-sizing:border-box}
+body{font-family:Segoe UI,Roboto,Arial,sans-serif;line-height:1.5;margin:0;color:#222}
+.container{max-width:var(--max-width);margin:0 auto;padding:18px}
+
+/* Header / Navigation - uses Flexbox */
+.site-header{background:#1dc761;border-bottom:1px solid #2929a5}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:18px;padding:14px}
+.main-nav{display:flex;gap:12px}
+.main-nav .nav-link{padding:10px 12px;color:#333333;text-decoration:none;border-radius:6px}
+.main-nav .nav-link.active, .main-nav .nav-link:hover{background:var(--accent);color:#fff}
+
+/* Hero */
+.hero{background:hsl(180, 18%, 91%);padding:28px 0}
+.hero-inner{display:flex;align-items:center;gap:18px}
+.hero-text{flex:1}
+.hero-image img{width:220px;max-width:40vw;border-radius:8px}
+
+/* Circular avatar styling (used for hero and about profile) */
+.profile-image, .hero-image img{width:220px;height:220px;object-fit:cover;border-radius:50%;display:block}
+
+/* smaller avatar on narrow screens */
+@media (max-width:800px){
+  .profile-image, .hero-image img{width:180px;height:180px}
+}
+.lead{color:var(--muted);margin-top:0}
+
+/* About page uses float for image */
+.about .profile-image{float:left;width:35%;max-width:240px;margin-right:18px;border-radius:8px}
+.about .bio{overflow:hidden}
+.clearfix::after{content:"";display:table;clear:both}
+
+/* Skills cards - use Flexbox */
+.skills-grid{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+.card{flex:1 1 220px;padding:16px;border-radius:8px}
+.card h3{margin-top:0}
+
+/* Contact form */
+.contact-form{max-width:640px}
+.contact-form label{display:block;margin:12px 0}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;border:1px solid #d23c3c;border-radius:6px}
+.form-actions{display:flex;gap:8px;margin-top:12px}
+
+/* Footer */
+.site-footer{background:#ffffff;border-top:1px solid #e9e9ef;padding:12px;text-align:center;color:var(--muted)}
+
+/* Buttons */
+.btn{background:#eee;border:0;padding:8px 12px;border-radius:6px;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+
+/* Responsive adjustments */
+@media (max-width:800px){
+  .hero-inner{flex-direction:column}
+  .hero-image img{max-width:80%}
+  .about .profile-image{float:none;width:100%;margin:0 0 12px}
+  .profile-image, .hero-image img{width:150px;height:220px;border-radius:80%;object-fit:cover}
+  .skills-grid{flex-direction:column}
+}

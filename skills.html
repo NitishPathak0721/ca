@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Skills & Projects — Student Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">NITISH PATHAK</div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="skills.html" class="nav-link active">Skills</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container skills-section">
+      <h1>Skills & Projects</h1>
+      <p class="lead">Below are a few highlighted skills and small project summaries.</p>
+
+      <div class="skills-grid">
+        <article class="card" style="background:#fff7e6;border:2px solid #ffd591">
+          <h3>Front-end Development</h3>
+          <p>Building responsive interfaces using HTML and CSS, with attention to accessibility and semantics.</p>
+        </article>
+
+        <article class="card" style="background:#e6f7ff;border:2px solid #91d5ff">
+          <h3>Project: Portfolio Site</h3>
+          <p>A personal multi-page portfolio built with semantic HTML and CSS to showcase projects and skills.</p>
+        </article>
+
+        <article class="card" style="background:#f6ffed;border:2px solid #b7eb8f">
+          <h3>UI/UX Basics</h3>
+          <p>Experimenting with layout, color, and typography to improve usability and visual hierarchy.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year3"></span> NITISH PATHAK</div>
+  </footer>
+
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>
